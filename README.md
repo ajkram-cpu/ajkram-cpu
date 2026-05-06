@@ -1,25 +1,25 @@
-# Hi, I'm Andy Kram 👋
+# Hi, I'm Andy Kram 
 
 Business Analytics student at the University of Iowa pursuing a BBA in Finance and Business Analytics.
 
 ## Interests
 
-- 📊 Data Analytics
-- 💰 Financial Analysis
-- 📈 Power BI Dashboards
-- 🤖 Machine Learning
-- 🌐 Web Development
-- ☁️ Cloud Deployment
+- Data Analytics
+- Financial Analysis
+- Power BI Dashboards
+- Machine Learning
+- Web Development
+- Cloud Deployment
 
 ## Current Projects
 
-### 🍎 Calorie Tracker
+### Calorie Tracker
 A responsive calorie tracking web app built with HTML and CSS.
 
-### 🤖 Salary Prediction API
+### Salary Prediction API
 A Flask API that predicts salaries using machine learning.
 
-### 📊 Financial Variance Dashboard
+### Financial Variance Dashboard
 Interactive Power BI dashboard comparing actual vs budgeted financial data.
 
 ---
@@ -39,5 +39,5 @@ Interactive Power BI dashboard comparing actual vs budgeted financial data.
 
 ## Contact
 
-📧 ajkram@uiowa.edu
+ajkram@uiowa.edu
 
