@@ -22,9 +22,6 @@ A Flask API that predicts salaries using machine learning.
 ### 📊 Financial Variance Dashboard
 Interactive Power BI dashboard comparing actual vs budgeted financial data.
 
-### 🧠 LLM Advisor
-A product concept that helps developers choose the best AI model for projects.
-
 ---
 
 ## Technologies
