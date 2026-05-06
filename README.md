@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Andy Kram 👋
 
-<!--
-**ajkram-cpu/ajkram-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Analytics student at the University of Iowa pursuing a BBA in Finance and Business Analytics.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Data Analytics
+- 💰 Financial Analysis
+- 📈 Power BI Dashboards
+- 🤖 Machine Learning
+- 🌐 Web Development
+- ☁️ Cloud Deployment
+
+## Current Projects
+
+### 🍎 Calorie Tracker
+A responsive calorie tracking web app built with HTML and CSS.
+
+### 🤖 Salary Prediction API
+A Flask API that predicts salaries using machine learning.
+
+### 📊 Financial Variance Dashboard
+Interactive Power BI dashboard comparing actual vs budgeted financial data.
+
+### 🧠 LLM Advisor
+A product concept that helps developers choose the best AI model for projects.
+
+---
+
+## Technologies
+
+- Python
+- Flask
+- Power BI
+- HTML/CSS
+- GitHub
+- Azure
+- Excel
+- SQL
+
+---
+
+## Contact
+
+📧 ajkram@uiowa.edu
+
